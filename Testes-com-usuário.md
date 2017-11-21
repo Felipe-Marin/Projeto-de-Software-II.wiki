@@ -40,3 +40,8 @@ Número de usuário que conseguiram instalar o aplicativo por dispositivo:
 ![](https://github.com/Felipe-Marin/Projeto-de-Software-II/blob/master/Testes/gr%C3%A1ficos/grafico2.png)
 
 ## Alterações pós-teste
+
+Novas issues foram geradas baseadas nos testes com os usuários:
+
+* [Modificar exibição dos resíduos especiais](https://github.com/Felipe-Marin/Projeto-de-Software-II/issues/23)
+* [Alterar itens na lista de busca](https://github.com/Felipe-Marin/Projeto-de-Software-II/issues/24)
